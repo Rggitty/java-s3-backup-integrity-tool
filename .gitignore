@@ -1,0 +1,4 @@
+out/
+manifests/
+manifest-*.json
+.aws/
